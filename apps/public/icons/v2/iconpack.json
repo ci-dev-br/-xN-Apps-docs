@@ -1,5 +1,25 @@
 {
-    "icons": {
-        "arquivos": "arquivos.png"
+  "icons": {
+    "arquivos": "arquivos.png",
+    "financeiro": "financeiro.svg",
+    "seo": "seo.svg"
+  },
+  "entries": {
+    "financeiro": {
+      "file": "financeiro.svg",
+      "linkedApps": [
+        "Financeiro"
+      ],
+      "linkedActions": [],
+      "usageType": "app"
+    },
+    "seo": {
+      "file": "seo.svg",
+      "linkedApps": [
+        "SEO"
+      ],
+      "linkedActions": [],
+      "usageType": "app"
     }
+  }
 }

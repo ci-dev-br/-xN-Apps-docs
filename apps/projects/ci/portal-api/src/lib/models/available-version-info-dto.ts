@@ -94,6 +94,11 @@ export interface AvailableVersionInfoDto {
   shortCommit: string;
 
   /**
+   * Quantidade de arquivos atualmente em cache de memória no AppController
+   */
+  staticCacheFilesCount?: number;
+
+  /**
    * Versão atual da aplicação definida no package.json
    */
   version: string;
